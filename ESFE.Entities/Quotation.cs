@@ -17,7 +17,7 @@ public partial class Quotation
 
     public string? PaymentMethodName { get; set; }
 
-    public string? QuotationNumber { get; set; }
+    public long QuotationNumber { get; set; }
 
     public int? ValidityDays { get; set; }
 
