@@ -14,6 +14,9 @@ namespace ESFE.BusinessLogic.Mappings
         {
             config.NewConfig<Product, ProductResponse>()
             .Map(pd => pd.BrandName, p => p.Brand.BrandName);
+
+            config.NewConfig<User, UserResponse>()
+                .Map(ud => ud.RolName, u => u.Rol.RolName);
         }
     }
 }

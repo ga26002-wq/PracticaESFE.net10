@@ -67,3 +67,20 @@ public  class RoleResponse
     public string RolName { get; set; } = null!;
 
 }
+
+public class UserByIdResponse 
+{
+    public int UserId { get; set; }
+
+    public int RolId { get; set; }
+
+    public string UserName { get; set; } = null!;
+
+    public string UserNickname { get; set; } = null!;
+
+    public string UserPassword { get; set; } = null!;
+
+    public bool UserStatus { get; set; }
+
+    public DateTime RegistrationDate { get; set; }
+}
