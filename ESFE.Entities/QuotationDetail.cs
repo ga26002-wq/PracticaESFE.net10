@@ -5,11 +5,11 @@ namespace ESFE.Entities;
 
 public partial class QuotationDetail
 {
-    public int QuotationDetailId { get; set; }
+    public long QuotationDetailId { get; set; }
 
-    public int QuotationId { get; set; }
+    public long? QuotationId { get; set; }
 
-    public int ProductId { get; set; }
+    public long? ProductId { get; set; }
 
     public int? Quantity { get; set; }
 
@@ -17,7 +17,7 @@ public partial class QuotationDetail
 
     public decimal? Subtotal { get; set; }
 
-    public virtual Product Product { get; set; } = null!;
+    public virtual Product? Product { get; set; }
 
-    public virtual Quotation Quotation { get; set; } = null!;
+    public virtual Quotation? Quotation { get; set; }
 }

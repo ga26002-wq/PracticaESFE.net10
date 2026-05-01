@@ -9,13 +9,13 @@ public partial class User
 
     public int RolId { get; set; }
 
-    public string UserName { get; set; } = null!;
+    public string? UserName { get; set; }
 
-    public string UserNickname { get; set; } = null!;
+    public string? UserNickname { get; set; }
 
-    public string UserPassword { get; set; } = null!;
+    public string? UserPassword { get; set; }
 
-    public bool UserStatus { get; set; }
+    public bool? UserStatus { get; set; }
 
     public DateTime RegistrationDate { get; set; }
 
